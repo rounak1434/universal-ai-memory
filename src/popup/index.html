@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universal AI Memory</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>🧠 Memory</h1>
+      <div class="topbar-actions">
+        <button id="btn-export" class="ghost" title="Export all memories to a JSON file">Export</button>
+        <button id="btn-import" class="ghost" title="Import memories from a JSON file">Import</button>
+        <input id="file-import" type="file" accept="application/json,.json" hidden />
+      </div>
+    </header>
+
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search memories…" autocomplete="off" />
+      <select id="project-filter" title="Filter by project">
+        <option value="__all__">All projects</option>
+        <option value="__none__">No project</option>
+      </select>
+    </section>
+
+    <section class="project-bar">
+      <button id="btn-new-project" class="ghost small">+ New project</button>
+      <span id="stats" class="stats"></span>
+    </section>
+
+    <main id="memory-list" class="memory-list">
+      <p class="empty">Loading…</p>
+    </main>
+
+    <footer class="footer">
+      <span>Local-first · no cloud · your data stays here</span>
+    </footer>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+name: 💡 Feature request
+description: Suggest an idea for the project
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check ROADMAP.md first — your idea may already be planned.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      placeholder: I want to ... but currently I can't because ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Does this respect the project principles?
+      description: This project is local-first and never sends data off-device.
+      options:
+        - label: This feature does NOT require a backend, cloud storage, accounts, or telemetry.
+          required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I checked ROADMAP.md and existing issues.
+          required: true

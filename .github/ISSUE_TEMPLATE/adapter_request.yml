@@ -1,0 +1,38 @@
+name: 🔌 Platform adapter request
+description: Request (or volunteer to build) support for a new AI platform
+title: "[Adapter]: "
+labels: ["adapter", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Adapters are the easiest way to contribute. See CONTRIBUTING.md →
+        "Adding a platform adapter".
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: Claude / Gemini / Grok / Perplexity / ...
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Site URL(s)
+      placeholder: https://claude.ai/*
+    validations:
+      required: true
+  - type: textarea
+    id: dom
+    attributes:
+      label: DOM notes (optional)
+      description: How are user vs. assistant turns marked up? Any stable attributes/selectors?
+  - type: dropdown
+    id: volunteer
+    attributes:
+      label: Are you volunteering to build it?
+      options:
+        - "Yes, I'll open a PR"
+        - "No, just requesting"
+    validations:
+      required: true

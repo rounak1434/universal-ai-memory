@@ -1,0 +1,73 @@
+name: 🐛 Bug report
+description: Something doesn't work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! For **security issues**, do not file here — see SECURITY.md.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: When I press Ctrl+Shift+M on ChatGPT, nothing is saved.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open chatgpt.com
+        2. Select text
+        3. Click "Save to Memory"
+        4. Open the popup — memory is missing
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console output
+      description: |
+        Errors from the relevant context. Open DevTools for the service worker
+        (chrome://extensions → "service worker"), the popup (right-click → Inspect),
+        or the page (F12). Paste any `[UAML]` logs or exceptions.
+      render: shell
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & version
+      placeholder: Chrome 126 / Edge 126 / Brave 1.6x
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: Windows 11 / macOS 14 / Ubuntu 24.04
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight
+      options:
+        - label: I ran the latest build (`npm run build`) / latest release.
+          required: true
+        - label: I searched existing issues for a duplicate.
+          required: true
